@@ -27,7 +27,7 @@
 
 
 ~~~
-+ (2026-Aug) Among the above directions, leveraging generative models for data compression is a particular focus of our recent study. We are especially interested in generative video compression. The encoder extracts and transmits compact latents or semantic tokens. The decoder reconstructs the video from these latents and tokens as a generative prior based on video diffusion models. More information is available at [https://arxiv.org/abs/2607.17482 here].+
++ (2026-Aug) Among the above directions, leveraging generative models for data compression is a particular focus of our recent study. We are especially interested in generative video compression, with the goal of improving perceptual quality at ultra-low bitrates. The encoder extracts and transmits compact latents or semantic tokens. The decoder reconstructs the video from these latents and tokens as a generative prior based on video diffusion models. More information is available at [https://arxiv.org/abs/2607.17482 here].+
 ~~~
 
 ~~~
